@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bevp0wg33gt1i"]
+
+[ext_resource type="Script" uid="uid://cicwmsp2mj43a" path="res://menu_personagem.gd" id="1_c6lmf"]
+
+[node name="MenuPersonagem" type="Control" unique_id=313498445]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_c6lmf")
+
+[node name="TabContainer" type="TabContainer" parent="." unique_id=1327820053]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 40.0
+current_tab = 0
+
+[node name="Satus" type="MarginContainer" parent="TabContainer" unique_id=2136524491]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+metadata/_tab_index = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TabContainer/Satus" unique_id=1258974180]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="AtaqueLabel" type="Label" parent="TabContainer/Satus/VBoxContainer" unique_id=1019825802]
+layout_mode = 2
+text = "⚔️ Ataque: 15"
+
+[node name="DefesaLabel" type="Label" parent="TabContainer/Satus/VBoxContainer" unique_id=474980251]
+layout_mode = 2
+text = "🛡️ Defesa: 10"
+
+[node name="VelocidadeLabel" type="Label" parent="TabContainer/Satus/VBoxContainer" unique_id=326250572]
+layout_mode = 2
+text = "🏃 Velocidade: 8"
+
+[node name="Mochila" type="MarginContainer" parent="TabContainer" unique_id=2077547451]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TabContainer/Mochila" unique_id=576413869]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Item1" type="Button" parent="TabContainer/Mochila/HBoxContainer" unique_id=402481412]
+layout_mode = 2
+text = "poção (🧴)"
+
+[node name="Item2" type="Button" parent="TabContainer/Mochila/HBoxContainer" unique_id=1309080600]
+layout_mode = 2
+text = "pergaminho (📜)"
+
+[node name="Item3" type="Button" parent="TabContainer/Mochila/HBoxContainer" unique_id=1500278515]
+layout_mode = 2
+text = "chave (🔑)"
